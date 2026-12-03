@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abhinav Kumar — Computer Science Engineering student portfolio" />
+  <title>Abhinav Kumar | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="#home">AK</a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="kicker">B.Tech Computer Science student, Dehradun</p>
+        <h1>Hi, I'm <mark>Abhinav Kumar</mark>.</h1>
+        <p class="hero-text">I build practical software projects while exploring programming, web development, problem-solving and new technologies.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">See my projects</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+      </div>
+      <figure class="terminal" aria-label="Code sample about me">
+        <div class="term-bar"><i></i><i></i><i></i><span>abhinav.py</span></div>
+        <pre><code id="typed" data-text="class Developer:
+    name = &quot;Abhinav Kumar&quot;
+    degree = &quot;B.Tech CSE&quot;
+    since = 2024
+    languages = [&quot;C&quot;, &quot;C++&quot;, &quot;Python&quot;, &quot;Java&quot;]
+    web = [&quot;HTML&quot;, &quot;CSS&quot;, &quot;JavaScript&quot;]
+
+    def build(self):
+        return &quot;useful software&quot;"></code><span class="caret"></span></pre>
+      </figure>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a Computer Science Engineering student at Uttaranchal University, focused on building my foundation in programming and software development.</p>
+          <p>My current interests include web development, data structures, databases, object-oriented programming and Python/Java development.</p>
+        </div>
+        <aside class="objective"><h3>Career objective</h3><p>To apply programming, web development, problem-solving and software development skills in a professional environment while continuously learning new technologies.</p></aside>
+      </div>
+    </section>
+
+    <section id="skills" class="section band">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skill-grid">
+          <li>C</li><li>C++</li><li>Python</li><li>Java</li><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li><li>MySQL</li>
+        </ul>
+        <div class="skill-details">
+          <div><h3>Core</h3><p>Data Structures &amp; Algorithms<br>Object-Oriented Programming</p></div>
+          <div><h3>Database</h3><p>Database Management System<br>MySQL</p></div>
+          <div><h3>Development</h3><p>Web Development<br>Java &amp; Python Programming</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="projects">
+        <details class="project" open>
+          <summary><span class="p-title">Stock Portfolio Tracker</span><span class="tags"><b>Python</b><b>Data</b></span></summary>
+          <p>Python application that manages stock investments, calculates portfolio value, and stores records.</p>
+        </details>
+        <details class="project">
+          <summary><span class="p-title">Career Chatbot</span><span class="tags"><b>AI</b><b>Python</b><b>Chatbot</b></span></summary>
+          <p>AI chatbot developed to guide students regarding career options, higher education, and skills.</p>
+        </details>
+        <details class="project">
+          <summary><span class="p-title">Cricket Game Application</span><span class="tags"><b>C++</b><b>OOP</b></span></summary>
+          <p>Console-based cricket game using object-oriented programming concepts in C++.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="education" class="section band">
+      <div class="container">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li><time>2024 – present</time><h3>Bachelor of Technology, Computer Science</h3><p>Uttaranchal University</p></li>
+        </ol>
+        <div class="certs">
+          <h3>Certifications</h3>
+          <ul><li>Programming in C &amp; C++</li><li>Python Programming</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <h2>Let's build something useful together</h2>
+        <p>I'm open to learning opportunities, projects and professional connections.</p>
+        <div class="contact-list">
+          <a href="mailto:abhinav@example.com">abhinav@example.com</a>
+          <a href="tel:+9148937927492">+91 48937927492</a>
+          <span>Dehradun, Uttarakhand</span>
+        </div>
+        <div class="socials"><a href="#">GitHub</a><a href="#">LinkedIn</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><span>© 2026 Abhinav Kumar</span><span>Built with HTML, CSS &amp; JavaScript</span></div></footer>
+</body>
+</html>
